@@ -1,0 +1,26 @@
+name: Evaluation case
+description: Record a matching error and expected behavior
+title: "[Eval]: "
+labels: [evaluation]
+body:
+  - type: textarea
+    attributes:
+      label: Sanitized resume and JD case
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Error layer
+      options: [Input parsing, Hard rule, Semantic matching, Ranking, Explanation]
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Actual and expected result
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Regression acceptance criteria
+    validations:
+      required: true

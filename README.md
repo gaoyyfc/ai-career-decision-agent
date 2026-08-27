@@ -1,6 +1,10 @@
 # AI Career Decision Agent
 
+[![CI](https://github.com/gaoyyfc/ai-career-decision-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/gaoyyfc/ai-career-decision-agent/actions/workflows/ci.yml)
+
 面向求职者的 AI 岗位决策工具：解析简历与多个 JD，综合硬条件、技能语义、薪资和地点偏好进行匹配排序，并给出可追溯的优势、差距和简历优化建议。
+
+![AI 求职匹配工作台](docs/images/workspace.png)
 
 ## 核心问题
 
@@ -68,6 +72,10 @@ npm run dev
 ## 我的工作
 
 独立完成需求拆解、候选人/岗位画像设计、匹配权重与硬条件规则、Agent 工具链、前后端工作台和反馈评测闭环，并通过多轮样例测试减少错误匹配与技能遗漏。
+
+## 项目材料
+
+- [产品案例](docs/product-case-study.md) · [系统架构](docs/architecture.md) · [评测指标](docs/metrics.md) · [面试讲解](docs/interview-guide.md)
 
 ## 安全说明
 
